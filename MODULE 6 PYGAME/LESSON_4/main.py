@@ -39,7 +39,7 @@ running,won=True,False
 clock=pygame.time.Clock()
 while running:
     for event in pygame.event.get():
-        if event.type==pygame.QUIT or (event.type==pygame.KEYDOWN and event.key == pygame.k_x):
+        if event.type==pygame.QUIT or (event.type==pygame.KEYDOWN and event.key == pygame.K_0):
             running=False
 
 
@@ -60,7 +60,7 @@ while running:
         screen.blit(win_text, ((SCREEN_WIDTH - win_text.get_width()) //2,
         (SCREEN_HEIGHT - win_text.get_height()) // 2 ))
 
-        pygame.display.flip()
-        clock.tick(90)
+    pygame.display.flip()
+    clock.tick(90)
 
 pygame.quit()
